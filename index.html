@@ -1,211 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deanna Miranda Photo Portfolio</title>
-    <link rel="icon" type="image/x-icon" href="Images/Logos/Deanna Miranda (1).png">
-    <link rel="stylesheet" href="Styles/PortfolioStyleSheet.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Homemade+Apple&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap-grid.min.css" rel="stylesheet">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>The Deanna Miranda Gallery | Deanna Miranda Photography</title>
+
+    <meta
+        name="description"
+        content="The Deanna Miranda Gallery presents fine-art photography, coastal landscapes, storm-lit skies, and visual diary collections."
+    >
+
+    <link rel="stylesheet" href="styles/museum.css">
 </head>
 
 <body>
 
-    <nav class="navigation-text">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="Gallery_Nature.html">Nature</a></li>
-            <li><a href="ComingSoon.html">Moods</a></li>
-            <li><a href="Prints.html" target="_blank">Prints</a></li>
-            <li><a href="https://www.instagram.com/picturediaryofdee/" target="_blank">Social Media</a></li>
-            <li><a href="ComingSoon.html">Contact</a></li>
-        </ul>
-    </nav>
+    <!--Header-->
+    <header class="museum-header">
+        <nav class="museum-nav">
+            <a href="index.html" class="museum-logo">
+                Deanna Miranda Photography
+            </a>
 
-    <header class="hero">
-        <div class="hero-overlay"></div>
-
-            <div class="hero-content">
-                <img class="hero-logo" src="Images/Logos/Long Transparent Crop.png" alt="Deanna Miranda Photography Logo">
-
-                <p class="hero-kicker">Corpus Christi Photographer</p>
-
-                <h1>Quiet places.<br>Storm-lit stories.</h1>
-
-            <p class="hero-text">
-                Editorial, fine art, nature, and portrait photography shaped by mood,
-                atmosphere, and the beauty found beneath the surface.
-            </p>
-
-            <div class="hero-buttons">
-            <a href="#Work" class="btn-primary">View Portfolio</a>
-            <a href="Prints.html" target="_blank" class="btn-secondary">Shop Prints</a>
+            <div class="museum-nav-links">
+                <a href="#current-exhibition">Current Exhibition</a>
+                <a href="#collections">Collections</a>
+                <a href="#artist">The Artist</a>
+                <a href="#museum-shop">Museum Shop</a>
             </div>
-        </div>
+        </nav>
     </header>
-
+    
+    <!--Main-->
     <main>
 
-        <section class="About" id="About">
-            <div class="container">
-                <div class="row">
+        <!--Hero-->
+        <section class="museum-hero reveal">
+            <div class="museum-hero-overlay"></div>
+            <div class="museum-hero-content">
+                <p class="museum-eyebrow">
+                    Deanna Miranda Photography presents
+                </p>
 
-                    <div class="col-sm">
-                        <h1>Photography by<br>Deanna Miranda</h1>
+                <h1>The Deanna Miranda Gallery</h1>
 
-                        <ul class="bio-list">
-                            <li>_Location: Corpus Christi, TX</li>
-                            <li>_Occupation: Photographer</li>
-                        </ul>
-                    </div>
+                <p class="museum-tagline">
+                    Quiet places. Storm-lit stories.
+                </p>
 
-                    <div class="col-sm">
-                        <figure>
-                            <img src="Images/XSTUE1289.JPG" class="intro-img" alt="Portrait of Deanna Miranda">
-                            <figcaption class="main-image">Deanna Miranda</figcaption>
-                        </figure>
-                    </div>
+                <a href="#current-exhibition" class="museum-button" id="enter-gallery">
+                    Enter the Gallery
+                </a>
 
-                </div>
+                <p id="welcome-message"></p>
+                
             </div>
         </section>
 
-        <section class="project-amethyst" id="Experience">
-            <h2>Experience</h2>
 
-            <ul class="Experience-list">
-                <li>20+ years in retail customer service management</li>
-                <li>6 years of professional portrait photography experience</li>
-                <li>3 years of real estate photography experience</li>
-                <li>Expanding photography experience into product photography</li>
-            </ul>
+        <!--Current Exhibition-->
+        <section class="current-exhibition reveal" id="current-exhibition">
+            <div class="exhibition-image">
+                <img
+                    src="images/quiet-heavens-feature.jpg"
+                    alt="Storm clouds over a quiet coastal horizon"
+                >
+            </div>
+
+            <div class="exhibition-copy">
+                <p class="museum-label">Current Exhibition</p>
+
+                <h2>Quiet Heavens</h2>
+
+                <p>
+                    A study of weather, distance, silence, and the shifting
+                    light along the Texas coast.
+                </p>
+
+                <a href="exhibitions/quiet-heavens.html" class="text-link">
+                    Enter Exhibition
+                </a>
+            </div>
         </section>
+        
+        <!--Collections-->
+        <section class="museum-collections reveal" id="collections">
+            <div class="section-heading">
+                <p class="museum-label">The Collection Rooms</p>
+                <h2>Explore the Gallery</h2>
+            </div>
 
-        <section class="project" id="Work">
-            <div class="container">
-                <div class="row">
+            <div class="collection-grid">
 
-                    <div class="col-sm">
-                        <figure>
-                            <img src="Images/Nature/Resized/Paperflower.jpg" alt="Paperflower in the garden">
-                            <figcaption class="right-alignment">Floral</figcaption>
-                        </figure>
+                <article class="collection-card">
+                    <img
+                        src="images/quiet-heavens-between-storms.jpg"
+                        alt="Cloud-filled coastal sky"
+                    >
+                    <div class="collection-card-copy">
+                        <p>Collection I</p>
+                        <h3>Quiet Heavens</h3>
+                        <a href="./exhibitions/quiet-heavens.html">
+                            View Collection
+                        </a>
                     </div>
+                </article>
 
-                    <div class="col-sm">
-                        <h2>Inspired by Nature</h2>
-
-                        <p>
-                            My work captures the haunting beauty of moody,
-                            storm-driven landscapes and the raw presence of
-                            portraiture steeped in the tones of early photography.
-                            Blending nature's turmoil with human truth, each image
-                            echoes the atmosphere of a forgotten time, revealing
-                            what lies just beneath the surface.
-                        </p>
+                <article class="collection-card">
+                    <img
+                        src="images/coastal-texas-cover.jpg"
+                        alt="Coastal Texas landscape"
+                    >
+                    <div class="collection-card-copy">
+                        <p>Collection II</p>
+                        <h3>Coastal Texas</h3>
+                        <a href="./exhibitions/coastal-texas.html">
+                            View Collection
+                        </a>
                     </div>
+                </article>
 
-                </div>
+                <article class="collection-card">
+                    <img
+                        src="images/pictur-diray-cover.png"
+                        alt="Quiet personal diary moment"
+                    >
+                    <div class="collection-card-copy">
+                        <p>Collection III</p>
+                        <h3>Picture Diary of Dee</h3>
+                        <a href="./exhibitions/picture-diary-of-dee.html">
+                            View Collection
+                        </a>
+                    </div>
+                </article>
+
             </div>
         </section>
 
-        <section class="project-amethyst">
-            <div class="container">
-                <div class="row">
+        <!--Artist Note-->
+        <section class="artist-note reveal" id="artist">
+            <div class="artist-note-content">
+                <p class="museum-label">From the Artist</p>
 
-                    <div class="col-sm project-amethystleft">
-                        <h2>Drawn to Storms</h2>
+                <blockquote>
+                    The gallery is devoted to moments that often pass without
+                    ceremony...the gathering storm, the empty road, the quiet
+                    table, and the brief light that changes everything.
+                </blockquote>
 
-                        <p>
-                            Capturing the raw emotion of storm-lit skies,
-                            windswept landscapes, and the quiet drama of nature's
-                            darker moods. Deanna Miranda Photography is drawn to
-                            contrast, mystery, and moments that most overlook.
-                            Whether it's the quiet before the storm or the electric
-                            chaos of a thunderstorm, each image preserves the poetry
-                            of the weather.
-                        </p>
-                    </div>
-
-                    <div class="col-sm">
-                        <figure>
-                            <img src="Images/Storms/Resized/2.3_StormCloud_sharpened.jpg" alt="Storm clouds over the Gulf">
-                            <figcaption class="left-alignment">Storms over the Gulf</figcaption>
-                        </figure>
-                    </div>
-
-                </div>
+                <a href="artist.html" class="text-link">
+                    About the Artist
+                </a>
             </div>
         </section>
 
-        <section class="project">
-            <div class="container">
-                <div class="row">
+        <!--Museum Shop-->
+        <section class="museum-shop reveal" id="museum-shop">
+            <div class="museum-shop-content">
+                <p class="museum-label">Museum Shop</p>
 
-                    <div class="col-sm">
-                        <figure>
-                            <img src="Images/Nature/Resized/Bench.jpg" alt="Quiet moody bench scene">
-                            <figcaption class="right-alignment">Moods</figcaption>
-                        </figure>
-                    </div>
+                <h2>Collect the Work</h2>
 
-                    <div class="col-sm">
-                        <h2>Moods</h2>
+                <p>
+                    Selected prints, photographic works, and digital
+                    collections are available through the museum shop.
+                </p>
 
-                        <p>
-                            Moments suspended between shadow and light, 
-                            where landscapes become stories and ordinary places take on a cinematic presence.
-                        </p>
-
-                        <p>
-                            I seek not perfection, but presence: those quiet,
-                            contemplative instants where light barely clings to
-                            the face and emotion drifts like clouds over a landscape.
-                            This is portraiture that speaks in a silence that lingers,
-                            that remembers.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-        <section class="project-amethyst">
-            <div class="container">
-                <div class="row">
-
-                    <div class="col-sm project-amethystleft">
-                        <h2>Scenery</h2>
-
-                        <p>
-                            Storms rolling in. Empty roads. Quiet mornings. Light breaking through clouds. 
-                            Scenery that feels less like a place, and more like a memory.
-                        </p>
-
-                        <p>Coming soon.</p>
-                    </div>
-
-                    <div class="col-sm">
-                        <figure>
-                            <img src="Images/Nature/Resized/Steps.jpg" class="event-image" alt="Steps representing weddings and events">
-                            <figcaption class="left-alignment">Scenery and quiet spaces. — coming soon</figcaption>
-                        </figure>
-                    </div>
-
-                </div>
+                <a href="shop.html" class="museum-button museum-button-shop">
+                    Visit the Shop
+                </a>
             </div>
         </section>
 
     </main>
 
-    <footer>
-        <p>Designed and developed by Deanna Miranda &#169; 2025</p>
-        <p>Email: <a href="mailto:dmiranda@deannamirandaphotography.com">dmiranda@deannamirandaphotography.com</a></p>
-        <p>Website: <a href="index.html">Deanna Miranda Photography</a></p>
+    <!--Footer-->
+    <footer class="museum-footer">
+        <p>
+            The Deanna Miranda Gallery
+        </p>
+
+        <p>
+            Presented by Deanna Miranda Photography
+        </p>
+        <p>
+            Corpus Christi, Texas
+        </p>
+
+        <p>
+            &copy; 2026 Deanna Miranda Photography. All rights reserved.
+        </p>
     </footer>
 
+    <script src="scripts/script.js"></script>
+
 </body>
+
 </html>
