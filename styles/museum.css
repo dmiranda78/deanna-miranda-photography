@@ -474,8 +474,14 @@ Footer
 /*=====================
 Responsive Navigation
 =====================*/
+.museum-menu-toggle {
+    display: none;
+}
+
 @media (max-width: 850px) {
+
     .museum-nav {
+        position: relative;
         padding: 1rem 1.25rem;
     }
 
@@ -483,8 +489,37 @@ Responsive Navigation
         font-size: 0.9rem;
     }
 
+    .museum-menu-toggle {
+        display: block;
+        border: 0;
+        background: transparent;
+        color: var(--paper);
+        font-size: 1.7rem;
+        cursor: pointer;
+    }
+
     .museum-nav-links {
         display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        gap: 0;
+
+        background: rgba(9, 9, 10, 0.97);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .museum-nav-links.open {
+        display: flex;
+    }
+
+    .museum-nav-links a {
+        padding: 1rem 1.25rem;
+        border-top: 1px solid var(--line);
     }
 }
 

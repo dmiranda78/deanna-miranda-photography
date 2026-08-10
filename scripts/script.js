@@ -95,3 +95,24 @@ galleryImages.forEach((image)=> {
         event.preventDefault();
     });
 });
+
+// ------------------------------------
+// Mobile Navigation
+// ------------------------------------
+
+const menuToggle = document.querySelector(".museum-menu-toggle");
+const navLinks = document.querySelector(".museum-nav-links");
+
+if (menuToggle && navLinks) {
+
+    menuToggle.addEventListener("click", () => {
+
+        navLinks.classList.toggle("open");
+
+        const isOpen = navLinks.classList.contains("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+
+    });
+
+}
